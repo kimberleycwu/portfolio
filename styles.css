@@ -121,9 +121,10 @@ img {
   opacity: 0.7;
 }
 
-.latest,
 .project-tile {
   display: block;
+  padding: 20px;
+  background: #ffffff;
   border: 1px solid #e2e8f0;
   border-radius: 12px;
   text-decoration: none;
@@ -132,62 +133,48 @@ img {
   transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
-.latest {
-  padding: 28px;
-  margin-bottom: 32px;
-  background:
-    linear-gradient(rgba(248, 250, 252, 0.82), rgba(248, 250, 252, 0.82)),
-    url("assetsFolder/newspaper.jpg") center / cover no-repeat;
-}
-
-.project-tile {
-  padding: 20px;
-  background: #ffffff;
-}
-
-.latest:hover,
 .project-tile:hover {
   transform: translateY(-2px);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
   border-color: #7c39c0;
 }
 
-.latest:hover h2,
 .project-tile:hover h3 {
   color: #7c39c0;
 }
 
-.latest:focus-visible,
 .project-tile:focus-visible {
   outline: 2px solid #7c39c0;
   outline-offset: 3px;
 }
 
-.latest-label {
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #7c39c0;
-  margin-bottom: 12px;
-}
-
-.latest h2,
 .project-intro h1 {
   line-height: 1.2;
   margin-bottom: 8px;
 }
 
-.latest h2 {
-  font-size: 32px;
-}
-
-.latest-summary,
 .project-subtitle {
   color: #64748b;
 }
 
-.latest-kind,
+/* Homepage demo reel. Styled like .project-video but fully independent of it,
+   so either can be resized or restyled without affecting the other. */
+.demo-reel {
+  position: relative;
+  width: 90%;
+  aspect-ratio: 16 / 9;
+  margin: 0 auto 32px;
+}
+
+.demo-reel iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: 12px;
+}
+
 .project-category {
   display: inline-block;
   background: #f1f5f9;
@@ -405,10 +392,6 @@ img {
 
   .tabs p {
     font-size: 14px;
-  }
-
-  .latest h2 {
-    font-size: 26px;
   }
 
   .work-layout {
